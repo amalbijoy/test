@@ -7,3 +7,7 @@
 ## Ideas
 - Add basic CLI helper scripts
 - Document keyboard shortcuts and tips
+
+## Resources
+- Official documentation and setup guides
+- Troubleshooting notes and useful references
