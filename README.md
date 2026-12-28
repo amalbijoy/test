@@ -1,4 +1,9 @@
+# Project Notes
 
-# Test Repository
+## Quick Start
+- Clone the repository and review the setup steps.
+- Keep local configuration separate from tracked files.
 
-Pass 1 edit — collaborated with @misscompile.
+## Ideas
+- Add basic CLI helper scripts
+- Document keyboard shortcuts and tips
