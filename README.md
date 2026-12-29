@@ -19,3 +19,7 @@
 ## Maintenance
 - Review dependencies periodically
 - Keep notes organized by topic
+
+## Structure
+- Keep guides concise and easy to scan
+- Group related scripts into dedicated directories
