@@ -11,3 +11,7 @@
 ## Resources
 - Official documentation and setup guides
 - Troubleshooting notes and useful references
+
+## Contributing
+- Keep pull requests focused and easy to review
+- Update documentation alongside behavior changes
