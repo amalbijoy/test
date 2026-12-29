@@ -15,3 +15,7 @@
 ## Contributing
 - Keep pull requests focused and easy to review
 - Update documentation alongside behavior changes
+
+## Maintenance
+- Review dependencies periodically
+- Keep notes organized by topic
